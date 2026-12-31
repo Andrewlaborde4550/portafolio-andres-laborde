@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Andrés Laborde — Portafolio</title>
+  <meta name="description" content="Portafolio de Andrés Laborde — Ingeniería de Sistemas, Desarrollo de Software y Ciberseguridad." />
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Iconos Tabler -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav>
+    <div class="nav-logo">Andrés<span>Laborde</span></div>
+    <ul class="nav-links">
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#habilidades">Habilidades</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#experiencia">Experiencia</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <div class="hero">
+    <div>
+      <div class="hero-tag">
+        <div class="hero-dot"></div>
+        Disponible para oportunidades
+      </div>
+      <h1>
+        Software que<br>
+        construye.<br>
+        <em>Seguridad</em><br>
+        que protege.
+      </h1>
+      <p class="hero-sub">
+        Estudiante de Ingeniería de Sistemas en la  UTB · Apasionado por el desarrollo de software, la ciberseguridad, los datos y las redes.
+      </p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="document.getElementById('proyectos').scrollIntoView({behavior:'smooth'})">
+          Ver proyectos
+        </button>
+        <a class="btn-outline" href="assets/HOJA_DE_VIDA_ANDRÉS_LABORDE.pdf" target="_blank">
+          Descargar CV ↗
+        </a>
+      </div>
+    </div>
+
+    <!-- Terminal -->
+    <div class="hero-visual">
+      <div class="terminal-bar">
+        <div class="t-dot t-r"></div>
+        <div class="t-dot t-y"></div>
+        <div class="t-dot t-g"></div>
+        <span class="t-title">sentinel_scanner.py</span>
+      </div>
+      <div class="terminal-code">
+        <span class="tc-line tc-comment"># forensic device scanner</span>
+        <span class="tc-line"><span class="tc-key">def</span> <span class="tc-fn">scan_device</span>(target):</span>
+        <span class="tc-line">&nbsp;&nbsp;threats = <span class="tc-fn">analyze</span>(target)</span>
+        <span class="tc-line">&nbsp;&nbsp;<span class="tc-key">if</span> threats:</span>
+        <span class="tc-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="tc-fn">alert</span>(<span class="tc-str">"⚠ Riesgo detectado"</span>)</span>
+        <span class="tc-line">&nbsp;&nbsp;<span class="tc-key">return</span> <span class="tc-fn">report</span>(threats)</span>
+        <span class="tc-line">&nbsp;&nbsp;<span class="tc-cursor"></span></span>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-mini">
+          <div class="stat-num">10°</div>
+          <div class="stat-lbl">Semestre · UTB</div>
+        </div>
+        <div class="stat-mini">
+          <div class="stat-num">4</div>
+          <div class="stat-lbl">Proyectos reales</div>
+        </div>
+        <div class="stat-mini">
+          <div class="stat-num">3+</div>
+          <div class="stat-lbl">Apps en producción</div>
+        </div>
+        <div class="stat-mini">
+          <div class="stat-num">B1</div>
+          <div class="stat-lbl">Inglés · EF SET</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ===== SOBRE MÍ ===== -->
+  <section id="sobre-mi">
+    <div class="eyebrow">Sobre mí</div>
+    <div class="section-title">Quién soy</div>
+    <p class="section-sub">Un poco de contexto sobre mi camino.</p>
+    <div class="about-grid">
+      <div class="about-text">
+        Soy <strong>Andrés Laborde</strong>, estudiante de 10° semestre de Ingeniería de Sistemas y Computación en la
+        <strong>Universidad Tecnológica de Bolívar</strong>, Cartagena. Me apasiona construir software que resuelva
+        problemas reales y explorar el mundo de la ciberseguridad, los datos y las redes.<br><br>
+        Disfruto tanto el desarrollo full-stack como el análisis forense, la inteligencia de negocios y los sistemas
+        paralelos. Siempre buscando el siguiente reto técnico que valga la pena resolver.
+      </div>
+      <div class="about-facts">
+        <div class="fact-card">
+          <i class="ti ti-map-pin fact-icon" aria-hidden="true"></i>
+          <div>
+            <div class="fact-lbl">Ubicación</div>
+            <div class="fact-val">Cartagena, Colombia</div>
+          </div>
+        </div>
+        <div class="fact-card">
+          <i class="ti ti-school fact-icon" aria-hidden="true"></i>
+          <div>
+            <div class="fact-lbl">Universidad</div>
+            <div class="fact-val">UTB · 10° semestre</div>
+          </div>
+        </div>
+        <div class="fact-card">
+          <i class="ti ti-code fact-icon" aria-hidden="true"></i>
+          <div>
+            <div class="fact-lbl">Enfoque</div>
+            <div class="fact-val">Dev · Ciberseguridad · BI</div>
+          </div>
+        </div>
+        <div class="fact-card">
+          <i class="ti ti-language fact-icon" aria-hidden="true"></i>
+          <div>
+            <div class="fact-lbl">Idiomas</div>
+            <div class="fact-val">Español · Inglés B1</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ===== HABILIDADES ===== -->
+  <section id="habilidades">
+    <div class="eyebrow">Habilidades</div>
+    <div class="section-title">Stack técnico</div>
+    <p class="section-sub">Tecnologías con las que trabajo día a día.</p>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon"><i class="ti ti-shield-lock" aria-hidden="true"></i></div>
+        <div class="skill-name">Ciberseguridad</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Forense</span>
+          <span class="skill-tag">OSINT</span>
+          <span class="skill-tag">Ethical Hacking</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><i class="ti ti-brand-python" aria-hidden="true"></i></div>
+        <div class="skill-name">Python</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Flask</span>
+          <span class="skill-tag">Threading</span>
+          <span class="skill-tag">SQLAlchemy</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><i class="ti ti-database" aria-hidden="true"></i></div>
+        <div class="skill-name">Datos & BI</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Power BI</span>
+          <span class="skill-tag">SQL Server</span>
+          <span class="skill-tag">PostgreSQL</span>
+          <span class="skill-tag">MySQL</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><i class="ti ti-cloud" aria-hidden="true"></i></div>
+        <div class="skill-name">Cloud & DevOps</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Render</span>
+          <span class="skill-tag">GitHub</span>
+          <span class="skill-tag">Docker</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><i class="ti ti-device-gamepad-2" aria-hidden="true"></i></div>
+        <div class="skill-name">Game Dev</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Unity</span>
+          <span class="skill-tag">C#</span>
+          <span class="skill-tag">GitHub</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><i class="ti ti-world" aria-hidden="true"></i></div>
+        <div class="skill-name">Desarrollo web</div>
+        <div class="skill-tags">
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">Angular</span>
+          <span class="skill-tag">HTML/CSS</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ===== PROYECTOS ===== -->
+  <section id="proyectos">
+    <div class="eyebrow">Proyectos</div>
+    <div class="section-title">Lo que he construido</div>
+    <p class="section-sub">Proyectos reales, con propósito y en producción.</p>
+    <div class="projects-list">
+
+      <div class="project-card">
+        <div class="project-num">01</div>
+        <div>
+          <div class="project-name">Inventario Locura del Patacón</div>
+          <div class="project-desc">
+            App web de inventario en producción para un negocio gastronómico. Gestión de productos,
+            movimientos y usuarios con autenticación en la nube.
+          </div>
+          <div class="project-badges">
+            <span class="badge">Flask</span>
+            <span class="badge">SQLAlchemy</span>
+            <span class="badge">Supabase</span>
+            <span class="badge">Render</span>
+            <span class="badge">En producción</span>
+          </div>
+        </div>
+        <a class="project-link" href="https://inventario-locura-patacon.onrender.com" target="_blank" aria-label="Ver proyecto">
+          <i class="ti ti-external-link" aria-hidden="true"></i>
+        </a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-num">02</div>
+        <div>
+          <div class="project-name">Sistema de Registro Electoral</div>
+          <div class="project-desc">
+            Plataforma para gestión y registro de votantes con validación de datos, control de acceso
+            y generación de reportes. Construida con enfoque en integridad y trazabilidad.
+          </div>
+          <div class="project-badges">
+            <span class="badge">Python</span>
+            <span class="badge">Base de datos</span>
+            <span class="badge">Control de acceso</span>
+            <span class="badge">Reportes</span>
+          </div>
+        </div>
+        <a class="project-link" href="sistema-registro-electoral-production.up.railway.app" aria-label="Ver proyecto">
+          <i class="ti ti-external-link" aria-hidden="true"></i>
+        </a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-num">03</div>
+        <div>
+            <div class="project-name">Gamma Finance</div>
+            <div class="project-desc">
+            Videojuego desarrollado en Unity con mecánicas de gestión financiera. Proyecto sincronizado
+            mediante GitHub con flujo de trabajo colaborativo.
+            </div>
+            <div class="project-badges">
+            <span class="badge">Unity</span>
+            <span class="badge">C#</span>
+            <span class="badge">GitHub</span>
+            <span class="badge">Game Design</span>
+            </div>
+            <a href="https://papers.academic-conferences.org/index.php/ecgbl/article/view/4064/3706" target="_blank" class="article-link">
+            <i class="ti ti-file-text" aria-hidden="true"></i> Leer artículo
+            </a>
+        </div>
+        <a class="project-link" href="https://github.com/Andrewlaborde4550/Gamma-Finance.git" target="_blank">
+            <i class="ti ti-brand-github" aria-hidden="true"></i>
+        </a>
+        </div>
+
+      <div class="project-card">
+        <div class="project-num">04</div>
+        <div>
+          <div class="project-name">Sentinel Scanner</div>
+          <div class="project-desc">
+            Herramienta forense con GUI (.exe) para detectar indicadores de compromiso en dispositivos
+            Windows e iOS. Análisis de procesos, archivos y conexiones de red sospechosas.
+          </div>
+          <div class="project-badges">
+            <span class="badge">Python</span>
+            <span class="badge">PyInstaller</span>
+            <span class="badge">Forense</span>
+            <span class="badge">GUI</span>
+            <span class="badge">Windows & iOS</span>
+          </div>
+        </div>
+        <a class="project-link" href="#" aria-label="Ver proyecto">
+          <i class="ti ti-external-link" aria-hidden="true"></i>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ===== EXPERIENCIA ===== -->
+  <section id="experiencia">
+    <div class="eyebrow">Experiencia</div>
+    <div class="section-title">Trayectoria</div>
+    <p class="section-sub">Donde he crecido profesionalmente.</p>
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-node"><i class="ti ti-school" aria-hidden="true"></i></div>
+        <div>
+          <div class="exp-company">Universidad Tecnológica de Bolívar · Cartagena</div>
+          <div class="exp-role">Ingeniería de Sistemas y Computación</div>
+          <div class="exp-period">2022 – Presente</div>
+          <div class="exp-desc">
+            10° semestre. Computación paralela, arquitectura de datos, BI y
+            desarrollo de software. Proyectos integradores y publicacion de artículos.
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-node"><i class="ti ti-device-desktop" aria-hidden="true"></i></div>
+        <div>
+          <div class="exp-company">Proyectos independientes</div>
+          <div class="exp-role">Desarrollador Full-Stack & Seguridad</div>
+          <div class="exp-period">2024 – Presente</div>
+          <div class="exp-desc">
+            Apps web en producción, herramientas forenses, videojuegos en Unity y dashboards de
+            inteligencia de negocios. Trabajo con clientes reales y proyectos propios.
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-node"><i class="ti ti-certificate" aria-hidden="true"></i></div>
+        <div>
+          <div class="exp-company">Formación complementaria</div>
+          <div class="exp-role">Ciberseguridad</div>
+          <div class="exp-period">2024 – 2026</div>
+          <div class="exp-desc">
+            Fundamentos de ciberseguridad - Google, introducción a la ciberseguridad - Cisco,
+            y ciberseguridad nivel basico - Talento Tech(ministerio de la TIC).
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ===== CONTACTO ===== -->
+  <section id="contacto">
+    <div class="eyebrow">Contacto</div>
+    <div class="section-title">Hablemos</div>
+    <p class="section-sub">¿Tienes un proyecto o propuesta? Me interesa escucharte.</p>
+    <div class="contact-grid">
+      <a class="contact-card" href="mailto:tu@email.com">
+        <div class="contact-icon-wrap"><i class="ti ti-mail" aria-hidden="true"></i></div>
+        <div>
+          <div class="contact-lbl">Email</div>
+          <div class="contact-val">andresalejandrolaborde@email.com</div>
+        </div>
+      </a>
+      <a class="contact-card" href="https://linkedin.com/in/" target="_blank">
+        <div class="contact-icon-wrap"><i class="ti ti-brand-linkedin" aria-hidden="true"></i></div>
+        <div>
+          <div class="contact-lbl">LinkedIn</div>
+          <div class="contact-val">Andrés Laborde</div>
+        </div>
+      </a>
+      <a class="contact-card" href="https://github.com/Andrewlaborde4550" target="_blank">
+        <div class="contact-icon-wrap"><i class="ti ti-brand-github" aria-hidden="true"></i></div>
+        <div>
+          <div class="contact-lbl">GitHub</div>
+          <div class="contact-val">Andrewlaborde4550</div>
+        </div>
+      </a>
+      <a class="contact-card" href="https://wa.me/57" target="_blank">
+        <div class="contact-icon-wrap"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i></div>
+        <div>
+          <div class="contact-lbl">WhatsApp</div>
+          <div class="contact-val">+57 3118538078</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    Diseñado y construido por <span>Andrés Laborde</span> · 2025 · Cartagena, Colombia
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
